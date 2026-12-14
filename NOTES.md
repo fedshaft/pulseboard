@@ -133,7 +133,7 @@ per-table job (*what identifies a row in this table*), not one global thing.
 
 ## API keys (machine authentication)
 
-- **Problem:** humans log in with password + JWT. A server posting readings every
+- **Problem:** humans log in with password + session cookie. A server posting readings every
   few seconds can't "log in and click a button." Machines need a different proof.
 - **What it is:** a long random secret string, e.g. `pb_live_9f8a3c2e...`,
   generated with Python's `secrets.token_hex(32)`.
